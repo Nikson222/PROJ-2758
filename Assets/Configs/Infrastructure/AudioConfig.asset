@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c808e2f077841b098257cda1244b34a, type: 3}
+  m_Name: AudioConfig
+  m_EditorClassIdentifier: 
+  Sounds:
+  - Type: 0
+    Clip: {fileID: 8300000, guid: ee2d9ccb0f85949f69e6233310ee19a1, type: 3}
+  - Type: 1
+    Clip: {fileID: 8300000, guid: 6ef69e83cfce4466ca3e2f3d5ccca179, type: 3}
+  - Type: 2
+    Clip: {fileID: 8300000, guid: 3ecfeed2462cb4c7dbaa12240486b5e5, type: 3}
+  - Type: 3
+    Clip: {fileID: 8300000, guid: 73c32662cf8234f69a99ac5b003a3d11, type: 3}
+  - Type: 4
+    Clip: {fileID: 8300000, guid: 0b9b9c9de5f5b4b7c95f64c0cdc042bf, type: 3}
+  - Type: 5
+    Clip: {fileID: 8300000, guid: 78436467e29784327b7ec727f07c9ab9, type: 3}
+  MusicClips:
+  - {fileID: 8300000, guid: 1616343bc445b4e70b76edc1afed08d5, type: 3}
+  - {fileID: 8300000, guid: f8d8eb693497a453dab7276625fceb9a, type: 3}
+  StartMusicVolume: 0.15
+  StartSoundVolume: 0.7

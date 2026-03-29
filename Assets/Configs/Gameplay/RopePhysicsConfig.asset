@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33a82a6229db49ee9331f75934a79821, type: 3}
+  m_Name: RopePhysicsConfig
+  m_EditorClassIdentifier: Assembly-CSharp::_Scripts.Gameplay.Configs.RopePhysicsConfig
+  Gravity: 9.81
+  ConstraintIterations: 8
+  StretchStiffness: 0.6
+  VelocityDamping: 0.996
+  MaxStretchRatio: 1.6
+  BendStiffness: 0.15
+  Substeps: 2
+  EdgeSubdivisions: 4
+  SegmentSubdivisions: 4
+  SpringK: 550
+  LinkDamping: 1.2
+  BeadMass: 1
+  InternalNodeMass: 0.45
+  StartupPulse: 11
+  StartupPulseTime: 0.35

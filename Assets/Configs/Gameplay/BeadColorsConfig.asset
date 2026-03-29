@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a871c64350b4d7ca4b5631a4b607fd7, type: 3}
+  m_Name: BeadColorsConfig
+  m_EditorClassIdentifier: Assembly-CSharp::_Scripts.Gameplay.Configs.BeadColorsConfig
+  _colors:
+  - Type: 1
+    Color: {r: 1, g: 0, b: 0, a: 1}
+  - Type: 2
+    Color: {r: 0.034243345, g: 1, b: 0, a: 1}
+  - Type: 3
+    Color: {r: 0, g: 0.7202115, b: 1, a: 1}
+  - Type: 4
+    Color: {r: 1, g: 0.7052167, b: 0, a: 1}
+  - Type: 0
+    Color: {r: 1, g: 1, b: 1, a: 1}

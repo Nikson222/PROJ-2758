@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90b13777f40a4bdb887d4ef60e31905f, type: 3}
+  m_Name: LevelCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::_Scripts._Infrastructure.Configs.LevelCatalogConfig
+  LevelSceneName: LevelScene
+  Levels:
+  - {fileID: 11400000, guid: 8ff1556c13099184cafcbcab451af274, type: 2}
+  - {fileID: 11400000, guid: 98842c3e97cb440aa8bd019cf0ee4c54, type: 2}
+  - {fileID: 11400000, guid: ab12c2de8a9b94bb2b1bf0988ad34f66, type: 2}
+  - {fileID: 11400000, guid: 915799d4cf8ae4d88a95ca99c40d6e48, type: 2}

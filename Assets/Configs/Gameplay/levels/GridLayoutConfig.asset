@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29a88ca02308441a807ad0c7b0c80dda, type: 3}
+  m_Name: GridLayoutConfig
+  m_EditorClassIdentifier: Assembly-CSharp::_Scripts.Gameplay.Configs.GridLayoutConfig
+  ScaleMode: 0
+  Columns: 10
+  Rows: 20
+  CellWidthWorld: 1
+  CellHeightWorld: 1
+  MinColumns: 3
+  MinRows: 6
+  PaddingLeft: 0.05
+  PaddingRight: 0.05
+  PaddingTop: 0.08
+  PaddingBottom: 0.12
+  TargetZ: 0
+  OrthographicSize: 15
+  CenteredCoordinates: 1

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d0d0868697d461ab08f52ea2452b775, type: 3}
+  m_Name: ColorCuttingPrefabs
+  m_EditorClassIdentifier: Assembly-CSharp::CodeBase.Gameplay.ColorCutting.Configs.ColorCuttingPrefabs
+  RopeViewPrefab: {fileID: 2297003453456254675, guid: 9046cf79075bef84cb8134c13e531b17, type: 3}
+  BeadViewPrefab: {fileID: 4596953944481875027, guid: 68b6204511d5dd3419dda2157ef2b8ab, type: 3}
+  AnchorBeadPrefab: {fileID: 4596953944481875027, guid: a2689fc0716a6458b960a77657bcb866, type: 3}
+  StaticCollectorPrefab: {fileID: 552279241011801714, guid: 8353a1b64c3d1492ab9610f93cd1f1d7, type: 3}
+  MovingCollectorPrefab: {fileID: 7683660154571665854, guid: 8bfbc04385b024f92826cb303ff1d083, type: 3}
